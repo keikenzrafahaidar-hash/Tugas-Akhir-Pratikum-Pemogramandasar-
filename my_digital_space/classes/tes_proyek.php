@@ -2,7 +2,7 @@
 <?php
 
 // Memanggil class Proyek dan ProyekWeb
-require_once "Proyek.php";
+require_once "proyek.php";
 
 // Membuat objek dari class ProyekWeb (OOP)
 $o_proyek = new ProyekWeb(
