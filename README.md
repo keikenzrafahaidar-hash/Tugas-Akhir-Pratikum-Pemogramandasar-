@@ -18,3 +18,12 @@ Proyek ini dikembangkan sebagai Tugas Akhir Praktikum Pemrograman Dasar 2026 men
 - **CSS** — digunakan untuk mengatur tampilan dan desain antarmuka aplikasi.
 - **MySQL** — digunakan sebagai database untuk menyimpan data proyek.
 - **XAMPP** — digunakan sebagai server lokal untuk menjalankan aplikasi PHP dan MySQL.
+
+## Fitur Utama
+
+- **Menambahkan Proyek** — pengguna dapat menambahkan proyek baru dengan mengisi nama proyek, kategori, deskripsi, tanggal, dan gambar dokumentasi.
+- **Menampilkan Daftar Proyek** — aplikasi menampilkan seluruh proyek yang telah disimpan pada halaman utama.
+- **Melihat Detail Proyek** — pengguna dapat melihat informasi proyek secara lebih lengkap.
+- **Mengedit Proyek** — pengguna dapat mengubah informasi proyek yang sudah tersimpan, termasuk mengganti gambar dokumentasi.
+- **Menghapus Proyek** — pengguna dapat menghapus proyek yang sudah tidak diperlukan.
+- **Mengunggah Gambar** — pengguna dapat menambahkan gambar sebagai dokumentasi setiap proyek.
