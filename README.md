@@ -70,3 +70,27 @@ my_digital_space/
 - `pages/` — berisi halaman untuk menambah, melihat, mengedit, dan menghapus proyek.
 - `index.php` — halaman utama yang menampilkan daftar proyek.
 - `tes_koneksi.php` — digunakan untuk menguji koneksi ke basis data.
+
+## Instalasi dan Cara Menjalankan
+
+Untuk menjalankan aplikasi My Digital Space di komputer, ikuti langkah-langkah berikut:
+
+1. **Instal XAMPP** pada komputer.
+2. **Jalankan Apache dan MySQL** melalui XAMPP Control Panel.
+3. **Salin folder proyek** `my_digital_space` ke dalam folder `htdocs`.
+4. **Buat basis data** dengan nama `my_digital_space` melalui phpMyAdmin.
+5. **Impor file database** yang telah disediakan ke dalam basis data tersebut.
+6. **Periksa konfigurasi koneksi** pada file `config/koneksi.php` agar sesuai dengan pengaturan MySQL di komputer.
+7. **Buka aplikasi** melalui browser dengan alamat:
+
+   `http://localhost/my_digital_space/`
+
+## Cara Menggunakan Aplikasi
+
+1. Buka halaman utama My Digital Space.
+2. Klik tombol **Tambah Proyek** untuk memasukkan proyek baru.
+3. Isi nama proyek, kategori, deskripsi, tanggal, dan unggah gambar dokumentasi.
+4. Klik **Simpan Proyek** untuk menyimpan data.
+5. Pilih **Lihat Detail** untuk melihat informasi proyek.
+6. Gunakan tombol **Edit Proyek** untuk mengubah informasi.
+7. Gunakan tombol **Hapus Proyek** jika ingin menghapus data proyek.
