@@ -27,3 +27,14 @@ Proyek ini dikembangkan sebagai Tugas Akhir Praktikum Pemrograman Dasar 2026 men
 - **Mengedit Proyek** — pengguna dapat mengubah informasi proyek yang sudah tersimpan, termasuk mengganti gambar dokumentasi.
 - **Menghapus Proyek** — pengguna dapat menghapus proyek yang sudah tidak diperlukan.
 - **Mengunggah Gambar** — pengguna dapat menambahkan gambar sebagai dokumentasi setiap proyek.
+
+## Materi Praktikum yang Diterapkan
+
+Berikut beberapa materi praktikum Pemrograman Dasar yang diterapkan dalam pengembangan aplikasi My Digital Space:
+
+1. **Variabel, Tipe Data, dan Array** — digunakan untuk menyimpan dan mengelola informasi proyek, seperti nama, kategori, deskripsi, tanggal, dan gambar.
+2. **Conditional** — digunakan untuk melakukan pengecekan data, validasi formulir, serta menentukan kondisi berdasarkan proses yang dijalankan.
+3. **Looping** — digunakan untuk menampilkan seluruh data proyek dari basis data secara berulang pada halaman utama.
+4. **Function dan Method** — digunakan untuk mengelompokkan perintah tertentu agar program lebih terstruktur dan mudah digunakan kembali.
+5. **Object-Oriented Programming (OOP)** — diterapkan melalui pembuatan class, object, constructor, atribut, method, inheritance, dan overriding.
+6. **Graphical User Interface (GUI)** — diterapkan melalui halaman web, formulir, tombol, tampilan daftar proyek, dan desain antarmuka menggunakan HTML dan CSS.
