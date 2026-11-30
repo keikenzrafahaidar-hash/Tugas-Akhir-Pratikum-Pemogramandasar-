@@ -94,3 +94,15 @@ Untuk menjalankan aplikasi My Digital Space di komputer, ikuti langkah-langkah b
 5. Pilih **Lihat Detail** untuk melihat informasi proyek.
 6. Gunakan tombol **Edit Proyek** untuk mengubah informasi.
 7. Gunakan tombol **Hapus Proyek** jika ingin menghapus data proyek.
+
+## Kredit
+
+- **Pengembang:** Rafa Haidar Keitaro
+- **Program Studi:** Teknik Komputer, Universitas Diponegoro
+- **Tugas:** Tugas Akhir Praktikum Pemrograman Dasar 2026
+
+## Catatan
+
+Aplikasi My Digital Space dikembangkan sebagai proyek pembelajaran untuk menerapkan materi praktikum Pemrograman Dasar ke dalam bentuk aplikasi berbasis web.
+
+Proyek ini masih dapat dikembangkan lebih lanjut dengan penambahan fitur sesuai kebutuhan.
