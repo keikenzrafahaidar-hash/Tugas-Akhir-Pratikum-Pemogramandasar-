@@ -61,6 +61,7 @@ main {
     background-color: white;
     padding: 35px;
     border-radius: 12px;
+    animation: sambutanMasuk 1s ease;
 }
 
 .welcome h2,
@@ -147,6 +148,7 @@ form textarea:focus {
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: teksMuncul 1s ease;
 }
 
 .project-card:hover {
@@ -260,10 +262,11 @@ form textarea:focus {
     }
 }
 
+/* Animasi bergerak dari atas ke bawah */
 @keyframes sambutanMasuk {
     from {
         opacity: 0;
-        transform: translateY(20px);
+        transform: translateY(-20px);
     }
 
     to {
@@ -272,6 +275,7 @@ form textarea:focus {
     }
 }
 
+/* Animasi teks muncul perlahan */
 @keyframes teksMuncul {
     from {
         opacity: 0;
