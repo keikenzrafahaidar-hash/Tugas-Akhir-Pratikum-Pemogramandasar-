@@ -2,7 +2,7 @@
 <?php
 
 include "../config/koneksi.php";
-require_once "../classes/Proyek.php";
+require_once "../classes/proyek.php";
 
 // Menyiapkan pesan notifikasi
 $pesan = "";
