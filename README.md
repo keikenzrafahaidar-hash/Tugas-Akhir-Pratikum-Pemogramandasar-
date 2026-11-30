@@ -38,3 +38,35 @@ Berikut beberapa materi praktikum Pemrograman Dasar yang diterapkan dalam pengem
 4. **Function dan Method** — digunakan untuk mengelompokkan perintah tertentu agar program lebih terstruktur dan mudah digunakan kembali.
 5. **Object-Oriented Programming (OOP)** — diterapkan melalui pembuatan class, object, constructor, atribut, method, inheritance, dan overriding.
 6. **Graphical User Interface (GUI)** — diterapkan melalui halaman web, formulir, tombol, tampilan daftar proyek, dan desain antarmuka menggunakan HTML dan CSS.
+
+## Struktur Folder Proyek
+
+Berikut merupakan susunan folder dan file dalam aplikasi My Digital Space:
+
+```text
+my_digital_space/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+├── classes/
+│   ├── Proyek.php
+│   └── tes_proyek.php
+├── config/
+│   └── koneksi.php
+├── pages/
+│   ├── tambah.php
+│   ├── detail.php
+│   ├── edit.php
+│   └── hapus.php
+├── index.php
+└── tes_koneksi.php
+```
+
+**Keterangan:**
+- `assets/` — menyimpan file pendukung seperti CSS dan gambar.
+- `classes/` — berisi class untuk mengelola objek proyek.
+- `config/` — berisi pengaturan koneksi ke basis data.
+- `pages/` — berisi halaman untuk menambah, melihat, mengedit, dan menghapus proyek.
+- `index.php` — halaman utama yang menampilkan daftar proyek.
+- `tes_koneksi.php` — digunakan untuk menguji koneksi ke basis data.
