@@ -64,10 +64,10 @@ my_digital_space/
 ```
 
 **Keterangan:**
-- `assets/` — menyimpan file pendukung seperti CSS dan gambar.
-- `classes/` — berisi class untuk mengelola objek proyek.
-- `config/` — berisi pengaturan koneksi ke basis data.
-- `pages/` — berisi halaman untuk menambah, melihat, mengedit, dan menghapus proyek.
+- `assets` — menyimpan file pendukung seperti CSS dan gambar.
+- `classes` — berisi class untuk mengelola objek proyek.
+- `config` — berisi pengaturan koneksi ke basis data.
+- `pages` — berisi halaman untuk menambah, melihat, mengedit, dan menghapus proyek.
 - `index.php` — halaman utama yang menampilkan daftar proyek.
 - `tes_koneksi.php` — digunakan untuk menguji koneksi ke basis data.
 
