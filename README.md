@@ -79,7 +79,7 @@ Untuk menjalankan aplikasi My Digital Space di komputer, ikuti langkah-langkah b
 2. **Jalankan Apache dan MySQL** melalui XAMPP Control Panel.
 3. **Salin folder proyek** `my_digital_space` ke dalam folder `htdocs`.
 4. **Buat basis data** dengan nama `my_digital_space` melalui phpMyAdmin.
-5. **Impor file database** yang telah disediakan ke dalam basis data tersebut.
+5. **Impor file database** — pilih database `my_digital_space` di phpMyAdmin, kemudian klik menu Import dan pilih file `proyek.sql` yang tersedia di repository GitHub.
 6. **Periksa konfigurasi koneksi** pada file `config/koneksi.php` agar sesuai dengan pengaturan MySQL di komputer.
 7. **Buka aplikasi** melalui browser dengan alamat:
 
