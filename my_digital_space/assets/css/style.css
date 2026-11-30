@@ -1,0 +1,320 @@
+
+/* Mengatur tampilan dasar website */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f3fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Bagian header */
+header {
+    background-color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #7561b5;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #666;
+}
+
+/* Mengatur konten utama */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+/* Bagian selamat datang */
+.welcome {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    animation: sambutanMasuk 0.8s ease;
+}
+
+.welcome h2 {
+    margin-bottom: 18px;
+    animation: teksMuncul 0.8s ease;
+}
+
+.welcome p {
+    margin-bottom: 15px;
+    animation: teksMuncul 1s ease;
+}
+
+/* Bagian daftar proyek */
+.projects {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.welcome h2,
+.projects h2 {
+    margin-bottom: 18px;
+}
+
+.projects p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Tampilan tombol */
+.btn-tambah {
+    display: inline-block;
+    background-color: #7561b5;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-tambah:hover {
+    background-color: #604c9e;
+    transform: translateY(-3px);
+}
+
+/* Mengatur formulir input */
+form {
+    width: 100%;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input[type="text"],
+form input[type="date"],
+form input[type="file"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: white;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #7561b5;
+    box-shadow: 0 0 0 3px rgba(117, 97, 181, 0.12);
+}
+
+/* Menampilkan proyek dalam bentuk kartu */
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.project-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(117, 97, 181, 0.2);
+}
+
+/* Mengatur gambar proyek */
+.project-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eeeeee;
+    color: #777;
+}
+
+/* Informasi yang ditampilkan pada kartu */
+.project-info {
+    padding: 18px;
+    overflow-wrap: break-word;
+}
+
+.project-info h3 {
+    margin-bottom: 10px;
+    color: #7561b5;
+}
+
+.project-info p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Notifikasi ketika proyek berhasil disimpan */
+.notifikasi-sukses {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 18px;
+    background-color: #e8f8ee;
+    border-left: 5px solid #28a745;
+    border-radius: 10px;
+    animation: muncul 0.6s ease;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.ikon-sukses {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #28a745;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    animation: putar 0.7s ease;
+}
+
+.notifikasi-sukses p {
+    margin: 5px 0 0;
+}
+
+.notifikasi-sukses.menghilang {
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+/* Notifikasi ketika terjadi kesalahan */
+.notifikasi-error {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffeaea;
+    border-left: 5px solid #dc3545;
+    border-radius: 10px;
+    color: #a71d2a;
+}
+
+/* Animasi pada beberapa bagian website */
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes putar {
+    from {
+        transform: rotate(-180deg) scale(0.5);
+    }
+
+    to {
+        transform: rotate(0) scale(1);
+    }
+}
+
+@keyframes sambutanMasuk {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes teksMuncul {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Menyesuaikan tampilan untuk layar kecil */
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    main {
+        padding: 0 15px;
+        margin: 25px auto;
+    }
+
+    .welcome,
+    .projects {
+        padding: 22px;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .notifikasi-sukses,
+    .notifikasi-error {
+        margin: 15px;
+    }
+}
+
+/* Mengurangi animasi sesuai pengaturan perangkat */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
