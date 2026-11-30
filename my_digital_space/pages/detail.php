@@ -1,7 +1,7 @@
 
 <?php
 include "../config/koneksi.php";
-require_once "../classes/Proyek.php";
+require_once "../classes/proyek.php";
 
 // Mengambil ID proyek dari URL
 $id = $_GET['id'];
