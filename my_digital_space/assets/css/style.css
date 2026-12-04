@@ -8,7 +8,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f3fa;
+    background-color: #c7e0ff;
     color: #333;
     line-height: 1.6;
 }
@@ -21,7 +21,7 @@ header {
 }
 
 header h1 {
-    color: #7561b5;
+    color: #087afd;
     margin-bottom: 12px;
 }
 
@@ -77,7 +77,7 @@ main {
 /* Tampilan tombol */
 .btn-tambah {
     display: inline-block;
-    background-color: #7561b5;
+    background-color: #087afd;
     color: white;
     text-decoration: none;
     border: none;
@@ -90,7 +90,7 @@ main {
 }
 
 .btn-tambah:hover {
-    background-color: #604c9e;
+    background-color: #0669d9;
     transform: translateY(-3px);
 }
 
@@ -126,8 +126,8 @@ form textarea {
 form input:focus,
 form textarea:focus {
     outline: none;
-    border-color: #7561b5;
-    box-shadow: 0 0 0 3px rgba(117, 97, 181, 0.12);
+    border-color: #087afd;
+    box-shadow: 0 0 0 3px rgba(8, 122, 253, 0.12);
 }
 
 /* Menampilkan proyek dalam bentuk kartu */
@@ -153,7 +153,7 @@ form textarea:focus {
 
 .project-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(117, 97, 181, 0.2);
+    box-shadow: 0 10px 25px rgba(8, 122, 253, 0.2);
 }
 
 /* Mengatur gambar proyek */
@@ -182,7 +182,7 @@ form textarea:focus {
 
 .project-info h3 {
     margin-bottom: 10px;
-    color: #7561b5;
+    color: #087afd;
 }
 
 .project-info p {
@@ -198,7 +198,7 @@ form textarea:focus {
     max-width: 500px;
     margin: 20px auto;
     padding: 18px;
-    background-color: #e8f8ee;
+    background-color: #e8f5e9;
     border-left: 5px solid #28a745;
     border-radius: 10px;
     animation: muncul 0.6s ease;
@@ -288,7 +288,6 @@ form textarea:focus {
 
 /* Menyesuaikan tampilan untuk layar kecil */
 @media (max-width: 600px) {
-
     header {
         padding: 25px 15px;
     }
